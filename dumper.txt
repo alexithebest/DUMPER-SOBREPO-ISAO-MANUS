@@ -1,0 +1,226 @@
+00:26:11 -- [HudDumper 0.00s] ===== SNAPSHOT LeftCenter (botoes) =====
+00:26:11 -- [HudDumper 0.00s] LeftCenter <ScreenGui> | Enabled=true DisplayOrder=0
+00:26:11 -- [HudDumper 0.00s]   LeftCenter <Frame> | Visible=true | Size=UDim2.new(1,0,1,0) Pos=UDim2.new(0,0,0.5,0) Anchor=0, 0.5 | AbsPos=0, 35.4884033 AbsSize=1920, 893.023193 | BG=1, 1, 1 BGT=1 Z=1
+00:26:11 -- [HudDumper 0.00s]     Buttons <Frame> | Visible=true | Size=UDim2.new(0.062,0,0.38,0) Pos=UDim2.new(0.015625,0,0.5,0) Anchor=0, 0.5 | AbsPos=30.0000038, 312.325592 AbsSize=101.804649, 339.348816 | BG=1, 1, 1 BGT=1 Z=1
+00:26:11 -- [HudDumper 0.00s]       Index <ImageButton> | Visible=true | Size=UDim2.new(1,0,0.301527,0) Pos=UDim2.new(0.42,0,0.5,0) Anchor=0.5, 0.5 | AbsPos=30.0000038, 429.40097 AbsSize=101.804649, 101.804649 | BG=1, 1, 1 BGT=1 Z=1 | Image=rbxassetid://79371787677745 ImgTrans=0 Slice=0, 0, 0, 0
+00:26:11 -- [HudDumper 0.00s]         Icon <ImageLabel> | Visible=true | Size=UDim2.new(0.76055,0,0.76055,0) Pos=UDim2.new(0.5,0,0.5,0) Anchor=0.5, 0.5 | AbsPos=42.1885643, 441.589539 AbsSize=77.4275284, 77.4275208 | BG=1, 1, 1 BGT=1 Z=0 | Image=rbxassetid://93319118644975 ImgTrans=0 Slice=0, 0, 0, 0
+00:26:11 -- [HudDumper 0.00s]         Txt <TextLabel> | Visible=true | Size=UDim2.new(1,0,0.227848,0) Pos=UDim2.new(0.5,0,0.936709,0) Anchor=0.5, 0.5 | AbsPos=30.0000038, 513.164246 AbsSize=101.804649, 23.1959953 | BG=1, 1, 1 BGT=1 Z=1 | Text="Index" TextSize=14 Font=Enum.Font.Unknown TextColor=1, 1, 1
+00:26:11 -- [HudDumper 0.00s]           UIStroke <UIStroke> Color=0, 0, 0 Thickness=2 Transparency=0.3499999940395355
+00:26:11 -- [HudDumper 0.00s]       Rebirth <ImageButton> | Visible=true | Size=UDim2.new(1,0,0.301527,0) Pos=UDim2.new(1.556,0,0.158,0) Anchor=0.5, 0.5 | AbsPos=146.566315, 312.325592 AbsSize=101.804649, 101.804649 | BG=1, 1, 1 BGT=1 Z=1 | Image=rbxassetid://79371787677745 ImgTrans=0 Slice=0, 0, 0, 0
+00:26:11 -- [HudDumper 0.00s]         Icon <ImageLabel> | Visible=true | Size=UDim2.new(0.76055,0,0.76055,0) Pos=UDim2.new(0.5,0,0.5,0) Anchor=0.5, 0.5 | AbsPos=158.754883, 324.51416 AbsSize=77.4275284, 77.4275208 | BG=1, 1, 1 BGT=1 Z=0 | Image=rbxassetid://86596535725724 ImgTrans=0 Slice=0, 0, 0, 0
+00:26:11 -- [HudDumper 0.00s]         Txt <TextLabel> | Visible=true | Size=UDim2.new(1,0,0.227848,0) Pos=UDim2.new(0.5,0,0.936709,0) Anchor=0.5, 0.5 | AbsPos=146.566315, 396.088928 AbsSize=101.804649, 23.1959953 | BG=1, 1, 1 BGT=1 Z=1 | Text="Rebirth" TextSize=14 Font=Enum.Font.Unknown TextColor=1, 1, 1
+00:26:11 -- [HudDumper 0.00s]           UIStroke <UIStroke> Color=0, 0, 0 Thickness=2 Transparency=0.3499999940395355
+00:26:11 -- [HudDumper 0.00s]         Warning <ImageLabel> | Visible=false | Size=UDim2.new(0.371427,0,0.371427,0) Pos=UDim2.new(0.930215,0,0.0847851,0) Anchor=0.5, 0.5 | AbsPos=222.360016, 302.050629 AbsSize=37.8129921, 37.8129959 | BG=1, 1, 1 BGT=1 Z=0 | Image=rbxassetid://111561435115145 ImgTrans=0 Slice=0, 0, 0, 0
+00:26:11 -- [HudDumper 0.00s]       Shop <ImageButton> | Visible=true | Size=UDim2.new(1,0,0.301527,0) Pos=UDim2.new(0.42,0,0.158,0) Anchor=0.5, 0.5 | AbsPos=30.0000038, 312.325592 AbsSize=101.804649, 101.804649 | BG=1, 1, 1 BGT=1 Z=2 | Image=rbxassetid://88734015663903 ImgTrans=0 Slice=0, 0, 0, 0
+00:26:11 -- [HudDumper 0.00s]         Icon <ImageLabel> | Visible=true | Size=UDim2.new(0.76055,0,0.76055,0) Pos=UDim2.new(0.5,0,0.5,0) Anchor=0.5, 0.5 | AbsPos=42.1885643, 324.51416 AbsSize=77.4275284, 77.4275208 | BG=1, 1, 1 BGT=1 Z=0 | Image=rbxassetid://89737709634138 ImgTrans=0 Slice=0, 0, 0, 0
+00:26:11 -- [HudDumper 0.00s]         Txt <TextLabel> | Visible=true | Size=UDim2.new(1,0,0.227848,0) Pos=UDim2.new(0.5,0,0.936709,0) Anchor=0.5, 0.5 | AbsPos=30.0000038, 396.088928 AbsSize=101.804649, 23.1959953 | BG=1, 1, 1 BGT=1 Z=1 | Text="Shop" TextSize=14 Font=Enum.Font.Unknown TextColor=1, 1, 1
+00:26:11 -- [HudDumper 0.00s]           UIStroke <UIStroke> Color=0, 0, 0 Thickness=2 Transparency=0.3499999940395355
+00:26:11 -- [HudDumper 0.00s]         SaleTag <ImageLabel> | Visible=false | Size=UDim2.new(0.782,0,0.5,0) Pos=UDim2.new(0.25,0,0.035,0) Anchor=0.5, 0.5 | AbsPos=15.645546, 290.437592 AbsSize=79.6112366, 50.9023247 | BG=0.639216, 0.635294, 0.647059 BGT=1 Z=3 | Image=rbxassetid://134924045480340 ImgTrans=0 Slice=0, 0, 0, 0
+00:26:11 -- [HudDumper 0.00s]           Label <TextLabel> | Visible=true | Size=UDim2.new(0.75,0,0.3,0) Pos=UDim2.new(0.5,0,0.5,0) Anchor=0.5, 0.5 | AbsPos=25.5969505, 308.253418 AbsSize=59.7084274, 15.2706976 | BG=0.639216, 0.635294, 0.647059 BGT=1 Z=4 | Text="25% off" TextSize=8 Font=Enum.Font.Unknown TextColor=1, 1, 1
+00:26:11 -- [HudDumper 0.00s]             UIStroke <UIStroke> Color=0, 0, 0 Thickness=0.15000000596046448 Transparency=0
+00:26:11 -- [HudDumper 0.00s]         Vector <ImageLabel> | Visible=true | Size=UDim2.new(0.678382,0,0.731121,0) Pos=UDim2.new(0.0415687,0,-0.0918702,0) Anchor=0.5, 0.5 | AbsPos=-0.299350739, 265.757019 AbsSize=69.0624847, 74.4314957 | BG=1, 1, 1 BGT=1 Z=10 | Image=rbxassetid://84361901676899 ImgTrans=0 Slice=0, 0, 0, 0
+00:26:11 -- [HudDumper 0.00s]       DuelsMachinePlayerList <ImageButton> | Visible=true | Size=UDim2.new(1,0,0.301527,0) Pos=UDim2.new(1.556,0,0.5,0) Anchor=0.5, 0.5 | AbsPos=146.566315, 429.40097 AbsSize=101.804649, 101.804649 | BG=1, 1, 1 BGT=1 Z=1 | Image=rbxassetid://79371787677745 ImgTrans=0 Slice=0, 0, 0, 0
+00:26:11 -- [HudDumper 0.00s]         Txt <TextLabel> | Visible=true | Size=UDim2.new(1,0,0.227848,0) Pos=UDim2.new(0.5,0,0.936709,0) Anchor=0.5, 0.5 | AbsPos=146.566315, 513.164246 AbsSize=101.804649, 23.1959953 | BG=1, 1, 1 BGT=1 Z=1 | Text="Duels" TextSize=14 Font=Enum.Font.Unknown TextColor=1, 1, 1
+00:26:11 -- [HudDumper 0.00s]           UIStroke <UIStroke> Color=0, 0, 0 Thickness=2 Transparency=0.3499999940395355
+00:26:11 -- [HudDumper 0.00s]         Icon <ImageLabel> | Visible=true | Size=UDim2.new(0.76055,0,0.76055,0) Pos=UDim2.new(0.5,0,0.5,0) Anchor=0.5, 0.5 | AbsPos=158.754883, 441.589539 AbsSize=77.4275284, 77.4275208 | BG=1, 1, 1 BGT=1 Z=0 | Image=rbxassetid://134760943654413 ImgTrans=0 Slice=0, 0, 0, 0
+00:26:11 -- [HudDumper 0.00s]       TradePlayerList <ImageButton> | Visible=true | Size=UDim2.new(1,0,0.301527,0) Pos=UDim2.new(0.412,0,0.842,0) Anchor=0.5, 0.5 | AbsPos=30.0000038, 546.476257 AbsSize=101.804649, 101.804649 | BG=1, 1, 1 BGT=1 Z=1 | Image=rbxassetid://79371787677745 ImgTrans=0 Slice=0, 0, 0, 0
+00:26:11 -- [HudDumper 0.00s]         Txt <TextLabel> | Visible=true | Size=UDim2.new(1,0,0.227848,0) Pos=UDim2.new(0.5,0,0.936709,0) Anchor=0.5, 0.5 | AbsPos=30.0000038, 630.239563 AbsSize=101.804649, 23.1959953 | BG=1, 1, 1 BGT=1 Z=1 | Text="Trade" TextSize=14 Font=Enum.Font.Unknown TextColor=1, 1, 1
+00:26:11 -- [HudDumper 0.00s]           UIStroke <UIStroke> Color=0, 0, 0 Thickness=2 Transparency=0.3499999940395355
+00:26:11 -- [HudDumper 0.00s]         Icon <ImageLabel> | Visible=true | Size=UDim2.new(0.825,0,0.825,0) Pos=UDim2.new(0.525,0,0.475,0) Anchor=0.5, 0.5 | AbsPos=41.453022, 552.83905 AbsSize=83.9888382, 83.9888382 | BG=1, 1, 1 BGT=1 Z=0 | Image=rbxassetid://119817932868799 ImgTrans=0 Slice=0, 0, 0, 0
+00:26:11 -- [HudDumper 0.00s]       Codes <ImageButton> | Visible=true | Size=UDim2.new(1,0,0.301527,0) Pos=UDim2.new(1.556,0,0.842,0) Anchor=0.5, 0.5 | AbsPos=146.566315, 546.476257 AbsSize=101.804649, 101.804649 | BG=1, 1, 1 BGT=1 Z=1 | Image=rbxassetid://79371787677745 ImgTrans=0 Slice=0, 0, 0, 0
+00:26:11 -- [HudDumper 0.00s]         Txt <TextLabel> | Visible=true | Size=UDim2.new(1,0,0.227848,0) Pos=UDim2.new(0.5,0,0.936709,0) Anchor=0.5, 0.5 | AbsPos=146.566315, 630.239563 AbsSize=101.804649, 23.1959953 | BG=1, 1, 1 BGT=1 Z=1 | Text="Codes" TextSize=14 Font=Enum.Font.Unknown TextColor=1, 1, 1
+00:26:11 -- [HudDumper 0.01s]           UIStroke <UIStroke> Color=0, 0, 0 Thickness=2 Transparency=0.3499999940395355
+00:26:11 -- [HudDumper 0.01s]         Icon <ImageLabel> | Visible=true | Size=UDim2.new(0.85,0,0.85,0) Pos=UDim2.new(0.5,0,0.5,0) Anchor=0.5, 0.5 | AbsPos=154.20166, 554.111633 AbsSize=86.5339508, 86.5339508 | BG=1, 1, 1 BGT=1 Z=0 | Image=rbxassetid://80679498557422 ImgTrans=0 Slice=0, 0, 0, 0
+00:26:11 -- [HudDumper 0.01s]       UIGridLayout <UIGridLayout>
+00:26:11 -- [HudDumper 0.01s]       UIAspectRatioConstraint <UIAspectRatioConstraint>
+00:26:11 -- [HudDumper 0.01s]       EquipBrainrots <ImageButton> | Visible=false | Size=UDim2.new(1,0,0.301527,0) Pos=UDim2.new(1.556,0,0.842,0) Anchor=0.5, 0.5 | AbsPos=30.0000038, 312.325592 AbsSize=101.804649, 101.804649 | BG=1, 1, 1 BGT=1 Z=1 | Image=rbxassetid://79371787677745 ImgTrans=0 Slice=0, 0, 0, 0
+00:26:11 -- [HudDumper 0.01s]         Txt <TextLabel> | Visible=true | Size=UDim2.new(1,0,0.227848,0) Pos=UDim2.new(0.5,0,0.936709,0) Anchor=0.5, 0.5 | AbsPos=30.0000038, 396.088928 AbsSize=101.804649, 23.1959953 | BG=1, 1, 1 BGT=1 Z=1 | Text="Brainrots" TextSize=14 Font=Enum.Font.Unknown TextColor=1, 1, 1
+00:26:11 -- [HudDumper 0.01s]           UIStroke <UIStroke> Color=0, 0, 0 Thickness=2 Transparency=0.3499999940395355
+00:26:11 -- [HudDumper 0.01s]         Icon <ImageLabel> | Visible=true | Size=UDim2.new(0.8,0,0.8,0) Pos=UDim2.new(0.5,0,0.475,0) Anchor=0.5, 0.5 | AbsPos=40.1804695, 319.960938 AbsSize=81.443718, 81.443718 | BG=1, 1, 1 BGT=1 Z=0 | Image=rbxassetid://111204637248177 ImgTrans=0 Slice=0, 0, 0, 0
+00:26:11 -- [HudDumper 0.01s]     UIAspectRatioConstraint <UIAspectRatioConstraint>
+00:26:11 -- [HudDumper 0.01s]     Slowmode <ImageButton> | Visible=false | Size=UDim2.new(0.053,0,0.05,0) Pos=UDim2.new(0.015625,0,0.72,0) Anchor=0, 0 | AbsPos=30.0000038, 678.465149 AbsSize=101.760002, 40.7040024 | BG=1, 1, 1 BGT=1 Z=1 | Image=rbxassetid://137163242046829 ImgTrans=0 Slice=0, 0, 0, 0
+00:26:11 -- [HudDumper 0.01s]       Function <TextLabel> | Visible=true | Size=UDim2.new(0.7,0,0.7,0) Pos=UDim2.new(0.5,0,0.5,0) Anchor=0.5, 0.5 | AbsPos=45.2640038, 684.57074 AbsSize=71.2320023, 28.4928017 | BG=1, 1, 1 BGT=1 Z=1 | Text="ON" TextSize=14 Font=Enum.Font.GothamBold TextColor=1, 1, 1
+00:26:11 -- [HudDumper 0.01s]         UIStroke <UIStroke> Color=0, 0, 0 Thickness=3 Transparency=0
+00:26:11 -- [HudDumper 0.01s]       Slow <TextLabel> | Visible=true | Size=UDim2.new(1,0,0.6,0) Pos=UDim2.new(0.5,0,-0.25,0) Anchor=0.5, 0.5 | AbsPos=30.0000038, 656.077942 AbsSize=101.760002, 24.4224033 | BG=1, 1, 1 BGT=1 Z=1 | Text="Slow Mode" TextSize=14 Font=Enum.Font.GothamBold TextColor=1, 1, 1
+00:26:11 -- [HudDumper 0.01s]         UIStroke <UIStroke> Color=0, 0, 0 Thickness=3 Transparency=0
+00:26:11 -- [HudDumper 0.01s]       UIAspectRatioConstraint <UIAspectRatioConstraint>
+00:26:11 -- [HudDumper 0.01s] ===== FIM SNAPSHOT LeftCenter (botoes) =====
+00:26:11 -- [HudDumper 0.01s] ===== SNAPSHOT LeftBottom (dinheiro) =====
+00:26:11 -- [HudDumper 0.01s] LeftBottom <ScreenGui> | Enabled=true DisplayOrder=0
+00:26:11 -- [HudDumper 0.01s]   LeftBottom <Frame> | Visible=true | Size=UDim2.new(1,0,1,0) Pos=UDim2.new(0,0,1,0) Anchor=0, 1 | AbsPos=0, 128.976807 AbsSize=1920, 893.023193 | BG=1, 1, 1 BGT=1 Z=1
+00:26:11 -- [HudDumper 0.01s]     UIAspectRatioConstraint <UIAspectRatioConstraint>
+00:26:11 -- [HudDumper 0.01s]     Cashout <Frame> | Visible=true | Size=UDim2.new(0.14,0,0.176347,0) Pos=UDim2.new(0.03,0,0.79,0) Anchor=0, 1 | AbsPos=57.6000061, 676.982788 AbsSize=268.799988, 157.48233 | BG=1, 1, 1 BGT=1 Z=1
+00:26:11 -- [HudDumper 0.01s]       UIListLayout <UIListLayout>
+00:26:11 -- [HudDumper 0.01s]       Template <TextLabel> | Visible=false | Size=UDim2.new(1,0,0.25,0) Pos=UDim2.new(0.00999999,0,0.98,0) Anchor=0, 1 | AbsPos=57.6000061, 676.982788 AbsSize=268.799988, 39.3705826 | BG=1, 1, 1 BGT=1 Z=1 | Text="$30,000" TextSize=14 Font=Enum.Font.SourceSansBold TextColor=0.678431, 0, 0.0117647
+00:26:11 -- [HudDumper 0.01s]         UIStroke <UIStroke> Color=0, 0, 0 Thickness=3 Transparency=0
+00:26:11 -- [HudDumper 0.01s]     FriendBoost <TextLabel> | Visible=true | Size=UDim2.new(0.16,0,0.035,0) Pos=UDim2.new(0.011687,0,0.989975,0) Anchor=0, 1 | AbsPos=22.4391174, 981.79126 AbsSize=307.199982, 31.2558117 | BG=1, 1, 1 BGT=1 Z=1 | Text="Friend Boost: +0%" TextSize=14 Font=Enum.Font.SourceSansBold TextColor=0.933333, 0.933333, 0.933333
+00:26:11 -- [HudDumper 0.01s]       UIStroke <UIStroke> Color=0, 0, 0 Thickness=2 Transparency=0
+00:26:11 -- [HudDumper 0.01s]     Currency <TextLabel> | Visible=true | Size=UDim2.new(0.159693,0,0.095857,0) Pos=UDim2.new(0.00915646,0,0.968,0) Anchor=0, 1 | AbsPos=17.5804138, 907.820862 AbsSize=306.609924, 85.6025009 | BG=1, 1, 1 BGT=1 Z=1 | Text="$10.85Qa" TextSize=14 Font=Enum.Font.SourceSansBold TextColor=0.45098, 1, 0
+00:26:11 -- [HudDumper 0.01s]       UIStroke <UIStroke> Color=0, 0, 0 Thickness=3 Transparency=0
+00:26:11 -- [HudDumper 0.01s]     CC <TextLabel> | Visible=false | Size=UDim2.new(0.16,0,0.035,0) Pos=UDim2.new(0.011687,0,0.989975,0) Anchor=0, 1 | AbsPos=22.4391174, 981.79126 AbsSize=307.199982, 31.2558117 | BG=1, 1, 1 BGT=1 Z=1 | Text="CC Server" TextSize=14 Font=Enum.Font.SourceSansBold TextColor=0.933333, 0.933333, 0.933333
+00:26:11 -- [HudDumper 0.01s]       UIStroke <UIStroke> Color=0, 0, 0 Thickness=2 Transparency=0
+00:26:11 -- [HudDumper 0.01s]     Speed <TextLabel> | Visible=false | Size=UDim2.new(0.139,0,0.065,0) Pos=UDim2.new(0.04,0,0.875,0) Anchor=0, 1 | AbsPos=76.7999878, 852.325562 AbsSize=266.880005, 58.046505 | BG=1, 1, 1 BGT=1 Z=1 | Text="220" TextSize=14 Font=Enum.Font.SourceSansBold TextColor=0.411765, 0.772549, 1
+00:26:11 -- [HudDumper 0.01s]       UIStroke <UIStroke> Color=0, 0, 0 Thickness=3 Transparency=0
+00:26:11 -- [HudDumper 0.01s]       ImageLabel <ImageLabel> | Visible=true | Size=UDim2.new(1,0,1,0) Pos=UDim2.new(-0.025,0,0,0) Anchor=1, 0 | AbsPos=12.0814838, 852.325562 AbsSize=58.046505, 58.046505 | BG=1, 1, 1 BGT=1 Z=1 | Image=rbxassetid://79571919459802 ImgTrans=0 Slice=0, 0, 0, 0
+00:26:11 -- [HudDumper 0.01s]     CurrencyBunnyCoins <TextLabel> | Visible=false | Size=UDim2.new(0.139,0,0.07,0) Pos=UDim2.new(0.04,0,0.875,0) Anchor=0, 1 | AbsPos=76.7999878, 847.860474 AbsSize=266.880005, 62.5116234 | BG=1, 1, 1 BGT=1 Z=1 | Text="0" TextSize=14 Font=Enum.Font.SourceSansBold TextColor=1, 0.8, 0.00392157
+00:26:11 -- [HudDumper 0.01s]       UIStroke <UIStroke> Color=0, 0, 0 Thickness=3 Transparency=0
+00:26:11 -- [HudDumper 0.01s]       ImageLabel <ImageLabel> | Visible=true | Size=UDim2.new(1.1,0,1.1,0) Pos=UDim2.new(-0,0,0.5,0) Anchor=1, 0.5 | AbsPos=8.03720093, 844.734863 AbsSize=68.7627869, 68.7627869 | BG=1, 1, 1 BGT=1 Z=1 | Image=rbxassetid://104580984078313 ImgTrans=0 Slice=0, 0, 0, 0
+00:26:11 -- [HudDumper 0.01s]     CurrencyHoney <TextLabel> | Visible=true | Size=UDim2.new(0.139,0,0.07,0) Pos=UDim2.new(0.04,0,0.875,0) Anchor=0, 1 | AbsPos=76.7999878, 847.860474 AbsSize=266.880005, 62.5116234 | BG=1, 1, 1 BGT=1 Z=1 | Text="25" TextSize=14 Font=Enum.Font.SourceSansBold TextColor=1, 0.372549, 0.392157
+00:26:11 -- [HudDumper 0.01s]       UIStroke <UIStroke> Color=0, 0, 0 Thickness=3 Transparency=0
+00:26:11 -- [HudDumper 0.01s]       ImageLabel <ImageLabel> | Visible=true | Size=UDim2.new(1.1,0,1.1,0) Pos=UDim2.new(-0,0,0.5,0) Anchor=1, 0.5 | AbsPos=8.03720093, 844.734863 AbsSize=68.7627869, 68.7627869 | BG=1, 1, 1 BGT=1 Z=1 | Image=rbxassetid://81083444361233 ImgTrans=0 Slice=0, 0, 0, 0
+00:26:11 -- [HudDumper 0.01s] ===== FIM SNAPSHOT LeftBottom (dinheiro) =====
+00:26:11 -- [HudDumper 0.03s] PRONTO: clique em LOJA, INDEX, DUELOS, TROCA, CODIGOS e REBIRTH (feche cada tela pelo X).
+00:26:11 -- [HudDumper 0.03s] Depois abra e feche a TRADE REAL 1 vez (pra ver o que esconde o HUD).
+00:26:11 -- [HudDumper 0.03s] Quando terminar, copie TODO o log e me mande.
+00:26:13 -- [HudDumper 2.41s] CLIQUE no botao: Shop (Players.xg7xu.PlayerGui.LeftCenter.LeftCenter.Buttons.Shop)
+00:26:13 -- [HudDumper 2.41s] CLIQUE no botao: Shop (Players.xg7xu.PlayerGui.LeftCenter.LeftCenter.Buttons.Shop)
+00:26:13 -- [HudDumper 2.47s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(0,0,0.5,0) -> UDim2.new(-0.491127,0,0.5,0) AbsPos=-942.964539, 35.4884033
+00:26:14 -- [HudDumper 2.58s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.491127,0,0.5,0) -> UDim2.new(-0.869508,0,0.5,0) AbsPos=-1669.45447, 35.4884033
+00:26:14 -- [HudDumper 2.69s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.869508,0,0.5,0) -> UDim2.new(-0.980205,0,0.5,0) AbsPos=-1881.99414, 35.4884033
+00:26:14 -- [HudDumper 2.79s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.980205,0,0.5,0) -> UDim2.new(-0.999094,0,0.5,0) AbsPos=-1918.26111, 35.4884033
+00:26:14 -- [HudDumper 2.88s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:14 -- [HudDumper 2.88s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:14 -- [HudDumper 2.88s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:14 -- [HudDumper 2.88s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:14 -- [HudDumper 2.92s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.999094,0,0.5,0) -> UDim2.new(-1,0,0.5,0) AbsPos=-1920, 35.4884033
+00:26:14 -- [HudDumper 3.26s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:14 -- [HudDumper 3.26s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:14 -- [HudDumper 3.26s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:14 -- [HudDumper 3.26s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:14 -- [HudDumper 3.26s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:14 -- [HudDumper 3.26s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:14 -- [HudDumper 3.26s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:14 -- [HudDumper 3.26s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:14 -- [HudDumper 3.30s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:14 -- [HudDumper 3.30s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:14 -- [HudDumper 3.30s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:14 -- [HudDumper 3.30s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:14 -- [HudDumper 3.30s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:14 -- [HudDumper 3.30s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:14 -- [HudDumper 3.41s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-1,0,0.5,0) -> UDim2.new(-0.922488,0,0.5,0) AbsPos=-1771.17786, 35.4884033
+00:26:14 -- [HudDumper 3.51s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.922488,0,0.5,0) -> UDim2.new(-0.13339,0,0.5,0) AbsPos=-256.108276, 35.4884033
+00:26:14 -- [HudDumper 3.52s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:14 -- [HudDumper 3.52s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:14 -- [HudDumper 3.52s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:15 -- [HudDumper 3.62s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.13339,0,0.5,0) -> UDim2.new(-0.0193962,0,0.5,0) AbsPos=-37.2406616, 35.4884033
+00:26:15 -- [HudDumper 3.73s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.0193962,0,0.5,0) -> UDim2.new(-0.000770569,0,0.5,0) AbsPos=-1.47949219, 35.4884033
+00:26:15 -- [HudDumper 3.83s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.000770569,0,0.5,0) -> UDim2.new(0,0,0.5,0) AbsPos=0, 35.4884033
+00:26:15 -- [HudDumper 4.25s] CLIQUE no botao: Rebirth (Players.xg7xu.PlayerGui.LeftCenter.LeftCenter.Buttons.Rebirth)
+00:26:15 -- [HudDumper 4.25s] CLIQUE no botao: Rebirth (Players.xg7xu.PlayerGui.LeftCenter.LeftCenter.Buttons.Rebirth)
+00:26:15 -- [HudDumper 4.31s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:15 -- [HudDumper 4.35s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(0,0,0.5,0) -> UDim2.new(-0.678207,0,0.5,0) AbsPos=-1302.15747, 35.4884033
+00:26:15 -- [HudDumper 4.46s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.678207,0,0.5,0) -> UDim2.new(-0.932498,0,0.5,0) AbsPos=-1790.39636, 35.4884033
+00:26:15 -- [HudDumper 4.53s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:15 -- [HudDumper 4.53s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:15 -- [HudDumper 4.53s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:15 -- [HudDumper 4.53s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:15 -- [HudDumper 4.53s] REMOTE (evento recebido apos clique): ReplicatedStorage.Packages.Net.RE/6ieqbme9zvfvzitrszzqcqimmd3icrxraiqgnfsuv7sdw7en
+00:26:15 -- [HudDumper 4.56s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.932498,0,0.5,0) -> UDim2.new(-0.992212,0,0.5,0) AbsPos=-1905.04797, 35.4884033
+00:26:16 -- [HudDumper 4.62s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:16 -- [HudDumper 4.66s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.992212,0,0.5,0) -> UDim2.new(-0.999851,0,0.5,0) AbsPos=-1919.71423, 35.4884033
+00:26:16 -- [HudDumper 4.76s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.999851,0,0.5,0) -> UDim2.new(-1,0,0.5,0) AbsPos=-1920, 35.4884033
+00:26:16 -- [HudDumper 5.18s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-1,0,0.5,0) -> UDim2.new(-0.575578,0,0.5,0) AbsPos=-1105.10913, 35.4884033
+00:26:16 -- [HudDumper 5.28s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.575578,0,0.5,0) -> UDim2.new(-0.148955,0,0.5,0) AbsPos=-285.993225, 35.4884033
+00:26:16 -- [HudDumper 5.39s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.148955,0,0.5,0) -> UDim2.new(-0.0255329,0,0.5,0) AbsPos=-49.0231934, 35.4884033
+00:26:16 -- [HudDumper 5.40s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:16 -- [HudDumper 5.40s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:16 -- [HudDumper 5.40s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:16 -- [HudDumper 5.40s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:16 -- [HudDumper 5.40s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:16 -- [HudDumper 5.40s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:16 -- [HudDumper 5.40s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:16 -- [HudDumper 5.40s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:16 -- [HudDumper 5.49s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.0255329,0,0.5,0) -> UDim2.new(-0.00149143,0,0.5,0) AbsPos=-2.86352539, 35.4884033
+00:26:17 -- [HudDumper 5.60s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.00149143,0,0.5,0) -> UDim2.new(-7.7486e-07,0,0.5,0) AbsPos=-0.00146484375, 35.4884033
+00:26:17 -- [HudDumper 5.70s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-7.7486e-07,0,0.5,0) -> UDim2.new(0,0,0.5,0) AbsPos=0, 35.4884033
+00:26:17 -- [HudDumper 5.91s] CLIQUE no botao: Index (Players.xg7xu.PlayerGui.LeftCenter.LeftCenter.Buttons.Index)
+00:26:17 -- [HudDumper 5.91s] CLIQUE no botao: Index (Players.xg7xu.PlayerGui.LeftCenter.LeftCenter.Buttons.Index)
+00:26:17 -- [HudDumper 6.14s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(0,0,0.5,0) -> UDim2.new(-0.0714995,0,0.5,0) AbsPos=-137.279053, 35.4884033
+00:26:17 -- [HudDumper 6.25s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:17 -- [HudDumper 6.26s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.0714995,0,0.5,0) -> UDim2.new(-0.996039,0,0.5,0) AbsPos=-1912.3949, 35.4884033
+00:26:17 -- [HudDumper 6.37s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.996039,0,0.5,0) -> UDim2.new(-0.999991,0,0.5,0) AbsPos=-1919.98181, 35.4884033
+00:26:17 -- [HudDumper 6.47s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.999991,0,0.5,0) -> UDim2.new(-1,0,0.5,0) AbsPos=-1920, 35.4884033
+00:26:18 -- [HudDumper 6.55s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:18 -- [HudDumper 6.55s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:18 -- [HudDumper 6.56s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:18 -- [HudDumper 6.99s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-1,0,0.5,0) -> UDim2.new(-0.750973,0,0.5,0) AbsPos=-1441.86731, 35.4884033
+00:26:18 -- [HudDumper 7.10s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.750973,0,0.5,0) -> UDim2.new(-0.208725,0,0.5,0) AbsPos=-400.752075, 35.4884033
+00:26:18 -- [HudDumper 7.20s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.208725,0,0.5,0) -> UDim2.new(-0.0409875,0,0.5,0) AbsPos=-78.6959839, 35.4884033
+00:26:18 -- [HudDumper 7.31s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.0409875,0,0.5,0) -> UDim2.new(-0.00310099,0,0.5,0) AbsPos=-5.95391846, 35.4884033
+00:26:18 -- [HudDumper 7.42s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.00310099,0,0.5,0) -> UDim2.new(-1.18017e-05,0,0.5,0) AbsPos=-0.022644043, 35.4884033
+00:26:18 -- [HudDumper 7.52s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-1.18017e-05,0,0.5,0) -> UDim2.new(0,0,0.5,0) AbsPos=0, 35.4884033
+00:26:19 -- [HudDumper 7.68s] CLIQUE no botao: DuelsMachinePlayerList (Players.xg7xu.PlayerGui.LeftCenter.LeftCenter.Buttons.DuelsMachinePlayerList)
+00:26:19 -- [HudDumper 7.69s] CLIQUE no botao: DuelsMachinePlayerList (Players.xg7xu.PlayerGui.LeftCenter.LeftCenter.Buttons.DuelsMachinePlayerList)
+00:26:19 -- [HudDumper 7.72s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(0,0,0.5,0) -> UDim2.new(-0.331061,0,0.5,0) AbsPos=-635.636475, 35.4884033
+00:26:19 -- [HudDumper 7.82s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:19 -- [HudDumper 7.82s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:19 -- [HudDumper 7.82s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:19 -- [HudDumper 7.82s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:19 -- [HudDumper 7.82s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:19 -- [HudDumper 7.82s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:19 -- [HudDumper 7.83s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.331061,0,0.5,0) -> UDim2.new(-0.826174,0,0.5,0) AbsPos=-1586.25415, 35.4884033
+00:26:19 -- [HudDumper 7.94s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.826174,0,0.5,0) -> UDim2.new(-0.970428,0,0.5,0) AbsPos=-1863.22168, 35.4884033
+00:26:19 -- [HudDumper 8.04s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.970428,0,0.5,0) -> UDim2.new(-0.998095,0,0.5,0) AbsPos=-1916.34326, 35.4884033
+00:26:19 -- [HudDumper 8.14s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.998095,0,0.5,0) -> UDim2.new(-0.999997,0,0.5,0) AbsPos=-1919.99341, 35.4884033
+00:26:19 -- [HudDumper 8.25s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.999997,0,0.5,0) -> UDim2.new(-1,0,0.5,0) AbsPos=-1920, 35.4884033
+00:26:20 -- [HudDumper 8.55s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:20 -- [HudDumper 8.55s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:20 -- [HudDumper 8.55s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:21 -- [HudDumper 9.48s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-1,0,0.5,0) -> UDim2.new(-0.329393,0,0.5,0) AbsPos=-632.435425, 35.4884033
+00:26:21 -- [HudDumper 9.59s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.329393,0,0.5,0) -> UDim2.new(-0.0712726,0,0.5,0) AbsPos=-136.843384, 35.4884033
+00:26:21 -- [HudDumper 9.69s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.0712726,0,0.5,0) -> UDim2.new(-0.00800622,0,0.5,0) AbsPos=-15.3719482, 35.4884033
+00:26:21 -- [HudDumper 9.80s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.00800622,0,0.5,0) -> UDim2.new(-0.000154614,0,0.5,0) AbsPos=-0.296875, 35.4884033
+00:26:21 -- [HudDumper 9.90s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.000154614,0,0.5,0) -> UDim2.new(0,0,0.5,0) AbsPos=0, 35.4884033
+00:26:21 -- [HudDumper 10.19s] CLIQUE no botao: Codes (Players.xg7xu.PlayerGui.LeftCenter.LeftCenter.Buttons.Codes)
+00:26:21 -- [HudDumper 10.19s] CLIQUE no botao: Codes (Players.xg7xu.PlayerGui.LeftCenter.LeftCenter.Buttons.Codes)
+00:26:21 -- [HudDumper 10.21s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(0,0,0.5,0) -> UDim2.new(-0.217978,0,0.5,0) AbsPos=-418.518433, 35.4884033
+00:26:21 -- [HudDumper 10.31s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.217978,0,0.5,0) -> UDim2.new(-0.764593,0,0.5,0) AbsPos=-1468.01941, 35.4884033
+00:26:21 -- [HudDumper 10.41s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.764593,0,0.5,0) -> UDim2.new(-0.949308,0,0.5,0) AbsPos=-1822.67163, 35.4884033
+00:26:21 -- [HudDumper 10.52s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.949308,0,0.5,0) -> UDim2.new(-0.995847,0,0.5,0) AbsPos=-1912.02637, 35.4884033
+00:26:21 -- [HudDumper 10.55s] REMOTE (evento recebido apos clique): ReplicatedStorage.Packages.Net.RE/6ieqbme9zvfvzitrszzqcqimmd3icrxraiqgnfsuv7sdw7en
+00:26:21 -- [HudDumper 10.55s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:21 -- [HudDumper 10.55s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:21 -- [HudDumper 10.55s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:21 -- [HudDumper 10.55s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:22 -- [HudDumper 10.62s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.995847,0,0.5,0) -> UDim2.new(-0.999976,0,0.5,0) AbsPos=-1919.95398, 35.4884033
+00:26:22 -- [HudDumper 10.65s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:22 -- [HudDumper 10.73s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.999976,0,0.5,0) -> UDim2.new(-1,0,0.5,0) AbsPos=-1920, 35.4884033
+00:26:22 -- [HudDumper 11.14s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-1,0,0.5,0) -> UDim2.new(-0.342224,0,0.5,0) AbsPos=-657.070679, 35.4884033
+00:26:22 -- [HudDumper 11.24s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.342224,0,0.5,0) -> UDim2.new(-0.0748556,0,0.5,0) AbsPos=-143.722778, 35.4884033
+00:26:22 -- [HudDumper 11.35s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.0748556,0,0.5,0) -> UDim2.new(-0.0102566,0,0.5,0) AbsPos=-19.692627, 35.4884033
+00:26:22 -- [HudDumper 11.45s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.0102566,0,0.5,0) -> UDim2.new(-0.000196218,0,0.5,0) AbsPos=-0.376708984, 35.4884033
+00:26:23 -- [HudDumper 11.55s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.000196218,0,0.5,0) -> UDim2.new(0,0,0.5,0) AbsPos=0, 35.4884033
+00:26:23 -- [HudDumper 11.76s] CLIQUE no botao: TradePlayerList (Players.xg7xu.PlayerGui.LeftCenter.LeftCenter.Buttons.TradePlayerList)
+00:26:23 -- [HudDumper 11.76s] CLIQUE no botao: TradePlayerList (Players.xg7xu.PlayerGui.LeftCenter.LeftCenter.Buttons.TradePlayerList)
+00:26:23 -- [HudDumper 11.77s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(0,0,0.5,0) -> UDim2.new(-0.0677686,0,0.5,0) AbsPos=-130.115784, 35.4884033
+00:26:23 -- [HudDumper 11.88s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.0677686,0,0.5,0) -> UDim2.new(-0.733796,0,0.5,0) AbsPos=-1408.88867, 35.4884033
+00:26:23 -- [HudDumper 11.99s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.733796,0,0.5,0) -> UDim2.new(-0.950525,0,0.5,0) AbsPos=-1825.00757, 35.4884033
+00:26:23 -- [HudDumper 12.05s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:23 -- [HudDumper 12.09s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.950525,0,0.5,0) -> UDim2.new(-0.995884,0,0.5,0) AbsPos=-1912.09753, 35.4884033
+00:26:23 -- [HudDumper 12.14s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:23 -- [HudDumper 12.14s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:23 -- [HudDumper 12.14s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:23 -- [HudDumper 12.14s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:23 -- [HudDumper 12.14s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:23 -- [HudDumper 12.14s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:23 -- [HudDumper 12.14s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:23 -- [HudDumper 12.14s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:23 -- [HudDumper 12.14s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:23 -- [HudDumper 12.20s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.995884,0,0.5,0) -> UDim2.new(-0.999982,0,0.5,0) AbsPos=-1919.96606, 35.4884033
+00:26:23 -- [HudDumper 12.24s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:23 -- [HudDumper 12.24s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:23 -- [HudDumper 12.24s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:23 -- [HudDumper 12.24s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:23 -- [HudDumper 12.24s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:23 -- [HudDumper 12.24s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:23 -- [HudDumper 12.24s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:23 -- [HudDumper 12.31s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.999982,0,0.5,0) -> UDim2.new(-1,0,0.5,0) AbsPos=-1920, 35.4884033
+00:26:24 -- [HudDumper 12.55s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:24 -- [HudDumper 12.55s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:24 -- [HudDumper 12.55s] REMOTE (evento recebido apos clique): ReplicatedStorage.__ReplicatorInternal.RemoteEvent
+00:26:24 -- [HudDumper 12.73s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-1,0,0.5,0) -> UDim2.new(-0.630582,0,0.5,0) AbsPos=-1210.71704, 35.4884033
+00:26:24 -- [HudDumper 12.84s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.630582,0,0.5,0) -> UDim2.new(-0.159794,0,0.5,0) AbsPos=-306.803955, 35.4884033
+00:26:24 -- [HudDumper 12.94s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.159794,0,0.5,0) -> UDim2.new(-0.0319176,0,0.5,0) AbsPos=-61.2817383, 35.4884033
+00:26:24 -- [HudDumper 13.04s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.0319176,0,0.5,0) -> UDim2.new(-0.00209159,0,0.5,0) AbsPos=-4.01586914, 35.4884033
+00:26:24 -- [HudDumper 13.15s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-0.00209159,0,0.5,0) -> UDim2.new(-2.32458e-06,0,0.5,0) AbsPos=-0.00445556641, 35.4884033
+00:26:24 -- [HudDumper 13.28s] MUDOU Position: Players.xg7xu.PlayerGui.LeftCenter.LeftCenter UDim2.new(-2.32458e-06,0,0.5,0) -> UDim2.new(0,0,0.5,0) AbsPos=0, 35.4884033
