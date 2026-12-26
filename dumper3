@@ -1,0 +1,148 @@
+00:38:48 -- [DumperTres] ===== ARVORE ENXUTA TradePlayerList (Players.xg7xu.PlayerGui.TradePlayerList) =====
+00:38:48 -- [DumperTres] TradePlayerList <ScreenGui> | Enabled=true DisplayOrder=0
+00:38:48 -- [DumperTres]   TradePlayerList <Frame> | Visible=true | Size=UDim2.new(0.65,0,0.65,0) Pos=UDim2.new(0.5,0,0.5,0) Anchor=0.5, 0.5 | AbsPos=573.899963, 131 AbsSize=772.200073, 702 | BG=0, 0, 0 BGT=1 Z=1
+00:38:48 -- [DumperTres]     bg <Frame> | Visible=true | Size=UDim2.new(1,0,1,0) Pos=UDim2.new(0.5,0,0.5,0) Anchor=0.5, 0.5 | AbsPos=573.899963, 131 AbsSize=772.200073, 702 | BG=0, 0, 0 BGT=0.33000001311302185 Z=0
+00:38:48 -- [DumperTres]     Other <Frame> | Visible=false | Size=UDim2.new(1,0,1,0) Pos=UDim2.new(0,0,0,0) Anchor=0, 0 | AbsPos=573.899963, 131 AbsSize=772.200073, 702 | BG=1, 1, 1 BGT=1 Z=1
+00:38:48 -- [DumperTres]       List <ScrollingFrame> | Visible=true | Size=UDim2.new(0.97,0,0.73386,0) Pos=UDim2.new(0.5,0,0.61757,0) Anchor=0.5, 0.5 | AbsPos=585.483032, 306.949097 AbsSize=749.034119, 515.169922 | BG=1, 1, 1 BGT=1 Z=1 | CanvasSize=UDim2.new(0,0,0,0) ScrollPos=0, 0 AutoCanvas=Enum.AutomaticSize.Y
+00:38:48 -- [DumperTres]         UIListLayout <UIListLayout> FillDirection=Enum.FillDirection.Vertical Padding=0, 0 SortOrder=Enum.SortOrder.LayoutOrder HAlign=Enum.HorizontalAlignment.Left
+00:38:48 -- [DumperTres]         ... (6 itens no ScrollingFrame; mostrando so o primeiro)
+00:38:48 -- [DumperTres]         Frame <Frame> | Visible=true | Size=UDim2.new(1,0,0.186126,0) Pos=UDim2.new(0,0,0,0) Anchor=0, 0 | AbsPos=585.483032, 306.949097 AbsSize=749.034119, 95.8864212 | BG=0, 0, 0 BGT=1 Z=1
+00:38:48 -- [DumperTres]           Fill <Frame> | Visible=true | Size=UDim2.new(1,-3,0.975,-3) Pos=UDim2.new(0.5,0,1,0) Anchor=0.5, 1 | AbsPos=586.983032, 312.346252 AbsSize=746.034119, 90.4892654 | BG=0.137255, 0.176471, 0.196078 BGT=0 Z=1
+00:38:48 -- [DumperTres]             PlayerImage <ImageLabel> | Visible=true | Size=UDim2.new(0.131197,0,0.818179,0) Pos=UDim2.new(0.0140625,0,0.5,0) Anchor=0, 0.5 | AbsPos=597.474182, 320.572693 AbsSize=97.8776855, 74.036377 | BG=0, 0, 0 BGT=0.5 Z=2 | Image= ImgTrans=0
+00:38:48 -- [DumperTres]               Headshot <ImageLabel> | Visible=true | Size=UDim2.new(1,0,1,0) Pos=UDim2.new(0.5,0,0.5,0) Anchor=0.5, 0.5 | AbsPos=597.474182, 320.572693 AbsSize=97.8776855, 74.036377 | BG=1, 1, 1 BGT=1 Z=0 | Image=rbxthumb://type=AvatarHeadShot&id=47528603&w=100&h=100 ImgTrans=0
+00:38:48 -- [DumperTres]               UIStroke <UIStroke> Color=0, 0, 0 Thickness=1 Transparency=0
+00:38:48 -- [DumperTres]               Status <Frame> | Visible=true | Size=UDim2.new(0.25,0,0.25,0) Pos=UDim2.new(0.902,0,0.9,0) Anchor=0.5, 0.5 | AbsPos=676.505371, 377.950897 AbsSize=18.5090942, 18.5090942 | BG=0.337255, 0.827451, 0.290196 BGT=0 Z=1
+00:38:48 -- [DumperTres]                 UICorner <UICorner> CornerRadius=1, 0
+00:38:48 -- [DumperTres]                 UIStroke <UIStroke> Color=0, 0, 0 Thickness=1 Transparency=0
+00:38:48 -- [DumperTres]             Status2 <TextLabel> | Visible=true | Size=UDim2.new(0.442671,0,0.258661,0) Pos=UDim2.new(0.388305,0,0.79608,0) Anchor=0.5, 0.5 | AbsPos=711.547668, 372.679962 AbsSize=330.247681, 23.4060116 | BG=1, 1, 1 BGT=1 Z=1 | Text="Online" TextSize=14 Font=Enum.Font.GothamBold TextColor=0.337255, 0.827451, 0.290196
+00:38:48 -- [DumperTres]               UIStroke <UIStroke> Color=0, 0, 0 Thickness=2 Transparency=0
+00:38:48 -- [DumperTres]             Username <TextLabel> | Visible=true | Size=UDim2.new(0.510417,0,0.45,0) Pos=UDim2.new(0.422178,0,0.398179,0) Anchor=0.5, 0.5 | AbsPos=711.547729, 328.017059 AbsSize=380.788269, 40.7201691 | BG=1, 1, 1 BGT=1 Z=1 | Text="Crackop" TextSize=14 Font=Enum.Font.Unknown TextColor=1, 1, 1
+00:38:48 -- [DumperTres]               UIStroke <UIStroke> Color=0, 0, 0 Thickness=2 Transparency=0
+00:38:48 -- [DumperTres]             UIStroke <UIStroke> Color=0, 0, 0 Thickness=1 Transparency=0
+00:38:48 -- [DumperTres]             Send <ImageButton> | Visible=true | Size=UDim2.new(0.275359,0,0.579344,0) Pos=UDim2.new(0.828984,0,0.498148,0) Anchor=0.5, 0.5 | AbsPos=1102.7196, 331.21109 AbsSize=205.427383, 52.4244537 | BG=0.317647, 0.619608, 0.337255 BGT=0 Z=1 | Image= ImgTrans=0
+00:38:48 -- [DumperTres]               Txt <TextLabel> | Visible=true | Size=UDim2.new(0.9,0,0.6,0) Pos=UDim2.new(0.5,0,0.5,0) Anchor=0.5, 0.5 | AbsPos=1112.99097, 341.695984 AbsSize=184.884644, 31.4546738 | BG=1, 1, 1 BGT=1 Z=3 | Text="SEND" TextSize=14 Font=Enum.Font.Unknown TextColor=1, 1, 1
+00:38:48 -- [DumperTres]                 UIStroke <UIStroke> Color=0, 0, 0 Thickness=2.5 Transparency=0
+00:38:48 -- [DumperTres]               UIStroke <UIStroke> Color=0, 0, 0 Thickness=1 Transparency=0
+00:38:48 -- [DumperTres]         Frame <Frame> | Visible=true | Size=UDim2.new(1,0,0.186126,0) Pos=UDim2.new(0,0,0.186126,0) Anchor=0, 0 | AbsPos=585.483032, 402.83551 AbsSize=749.034119, 95.8864212 | BG=0, 0, 0 BGT=1 Z=1
+00:38:48 -- [DumperTres]           Fill <Frame> | Visible=true | Size=UDim2.new(1,-3,0.975,-3) Pos=UDim2.new(0.5,0,1,0) Anchor=0.5, 1 | AbsPos=586.983032, 408.232666 AbsSize=746.034119, 90.4892654 | BG=0.137255, 0.176471, 0.196078 BGT=0 Z=1
+00:38:48 -- [DumperTres]             PlayerImage <ImageLabel> | Visible=true | Size=UDim2.new(0.131197,0,0.818179,0) Pos=UDim2.new(0.0140625,0,0.5,0) Anchor=0, 0.5 | AbsPos=597.474182, 416.459106 AbsSize=97.8776855, 74.036377 | BG=0, 0, 0 BGT=0.5 Z=2 | Image= ImgTrans=0
+00:38:48 -- [DumperTres]               Headshot <ImageLabel> | Visible=true | Size=UDim2.new(1,0,1,0) Pos=UDim2.new(0.5,0,0.5,0) Anchor=0.5, 0.5 | AbsPos=597.474182, 416.459106 AbsSize=97.8776855, 74.036377 | BG=1, 1, 1 BGT=1 Z=0 | Image=rbxthumb://type=AvatarHeadShot&id=47528603&w=100&h=100 ImgTrans=0
+00:38:48 -- [DumperTres]               UIStroke <UIStroke> Color=0, 0, 0 Thickness=1 Transparency=0
+00:38:48 -- [DumperTres]               Status <Frame> | Visible=true | Size=UDim2.new(0.25,0,0.25,0) Pos=UDim2.new(0.902,0,0.9,0) Anchor=0.5, 0.5 | AbsPos=676.505371, 473.83728 AbsSize=18.5090942, 18.5090942 | BG=0.827451, 0.14902, 0.14902 BGT=0 Z=1
+00:38:48 -- [DumperTres]                 UICorner <UICorner> CornerRadius=1, 0
+00:38:48 -- [DumperTres]                 UIStroke <UIStroke> Color=0, 0, 0 Thickness=1 Transparency=0
+00:38:48 -- [DumperTres]             Status2 <TextLabel> | Visible=true | Size=UDim2.new(0.442671,0,0.258661,0) Pos=UDim2.new(0.388305,0,0.79608,0) Anchor=0.5, 0.5 | AbsPos=711.547668, 468.566345 AbsSize=330.247681, 23.4060116 | BG=1, 1, 1 BGT=1 Z=1 | Text="Offline" TextSize=14 Font=Enum.Font.GothamBold TextColor=0.827451, 0.14902, 0.14902
+00:38:48 -- [DumperTres]               UIStroke <UIStroke> Color=0, 0, 0 Thickness=2 Transparency=0
+00:38:48 -- [DumperTres]             Username <TextLabel> | Visible=true | Size=UDim2.new(0.510417,0,0.45,0) Pos=UDim2.new(0.422178,0,0.398179,0) Anchor=0.5, 0.5 | AbsPos=711.547729, 423.903473 AbsSize=380.788269, 40.7201691 | BG=1, 1, 1 BGT=1 Z=1 | Text="Username" TextSize=14 Font=Enum.Font.Unknown TextColor=1, 1, 1
+00:38:48 -- [DumperTres]               UIStroke <UIStroke> Color=0, 0, 0 Thickness=2 Transparency=0
+00:38:48 -- [DumperTres]             UIStroke <UIStroke> Color=0, 0, 0 Thickness=1 Transparency=0
+00:38:48 -- [DumperTres]             Send <ImageButton> | Visible=true | Size=UDim2.new(0.275359,0,0.579344,0) Pos=UDim2.new(0.828984,0,0.498148,0) Anchor=0.5, 0.5 | AbsPos=1102.7196, 427.097504 AbsSize=205.427383, 52.4244537 | BG=0.439216, 0.439216, 0.439216 BGT=0 Z=1 | Image= ImgTrans=0
+00:38:48 -- [DumperTres]               Txt <TextLabel> | Visible=true | Size=UDim2.new(0.9,0,0.6,0) Pos=UDim2.new(0.5,0,0.5,0) Anchor=0.5, 0.5 | AbsPos=1112.99097, 437.582397 AbsSize=184.884644, 31.4546738 | BG=1, 1, 1 BGT=1 Z=3 | Text="SEND" TextSize=14 Font=Enum.Font.Unknown TextColor=1, 1, 1
+00:38:48 -- [DumperTres]                 UIStroke <UIStroke> Color=0, 0, 0 Thickness=2.5 Transparency=0
+00:38:48 -- [DumperTres]               UIStroke <UIStroke> Color=0, 0, 0 Thickness=1 Transparency=0
+00:38:48 -- [DumperTres]         Frame <Frame> | Visible=true | Size=UDim2.new(1,0,0.186126,0) Pos=UDim2.new(0,0,0.372252,0) Anchor=0, 0 | AbsPos=585.483032, 498.721924 AbsSize=749.034119, 95.8863983 | BG=0, 0, 0 BGT=1 Z=1
+00:38:48 -- [DumperTres]           Fill <Frame> | Visible=true | Size=UDim2.new(1,-3,0.975,-3) Pos=UDim2.new(0.5,0,1,0) Anchor=0.5, 1 | AbsPos=586.983032, 504.11908 AbsSize=746.034119, 90.4892426 | BG=0.137255, 0.176471, 0.196078 BGT=0 Z=1
+00:38:48 -- [DumperTres]             PlayerImage <ImageLabel> | Visible=true | Size=UDim2.new(0.131197,0,0.818178,0) Pos=UDim2.new(0.0140625,0,0.5,0) Anchor=0, 0.5 | AbsPos=597.474182, 512.34552 AbsSize=97.8776855, 74.0363541 | BG=0, 0, 0 BGT=0.5 Z=2 | Image= ImgTrans=0
+00:38:48 -- [DumperTres]               Headshot <ImageLabel> | Visible=true | Size=UDim2.new(1,0,1,0) Pos=UDim2.new(0.5,0,0.5,0) Anchor=0.5, 0.5 | AbsPos=597.474182, 512.34552 AbsSize=97.8776855, 74.0363541 | BG=1, 1, 1 BGT=1 Z=0 | Image=rbxthumb://type=AvatarHeadShot&id=47528603&w=100&h=100 ImgTrans=0
+00:38:48 -- [DumperTres]               UIStroke <UIStroke> Color=0, 0, 0 Thickness=1 Transparency=0
+00:38:48 -- [DumperTres]               Status <Frame> | Visible=true | Size=UDim2.new(0.25,0,0.25,0) Pos=UDim2.new(0.902,0,0.9,0) Anchor=0.5, 0.5 | AbsPos=676.505371, 569.723694 AbsSize=18.5090885, 18.5090885 | BG=0.937255, 0.882353, 0.270588 BGT=0 Z=1
+00:38:48 -- [DumperTres]                 UICorner <UICorner> CornerRadius=1, 0
+00:38:48 -- [DumperTres]                 UIStroke <UIStroke> Color=0, 0, 0 Thickness=1 Transparency=0
+00:38:48 -- [DumperTres]             Status2 <TextLabel> | Visible=true | Size=UDim2.new(0.442671,0,0.258661,0) Pos=UDim2.new(0.388305,0,0.79608,0) Anchor=0.5, 0.5 | AbsPos=711.547668, 564.452759 AbsSize=330.247681, 23.4060135 | BG=1, 1, 1 BGT=1 Z=1 | Text="Away" TextSize=14 Font=Enum.Font.GothamBold TextColor=0.937255, 0.882353, 0.270588
+00:38:48 -- [DumperTres]               UIStroke <UIStroke> Color=0, 0, 0 Thickness=2 Transparency=0
+00:38:48 -- [DumperTres]             Username <TextLabel> | Visible=true | Size=UDim2.new(0.510417,0,0.45,0) Pos=UDim2.new(0.422178,0,0.398179,0) Anchor=0.5, 0.5 | AbsPos=711.547729, 519.789856 AbsSize=380.788269, 40.7201576 | BG=1, 1, 1 BGT=1 Z=1 | Text="OnlyTwentyCharacters" TextSize=14 Font=Enum.Font.Unknown TextColor=1, 1, 1
+00:38:48 -- [DumperTres]               UIStroke <UIStroke> Color=0, 0, 0 Thickness=2 Transparency=0
+00:38:48 -- [DumperTres]             UIStroke <UIStroke> Color=0, 0, 0 Thickness=1 Transparency=0
+00:38:48 -- [DumperTres]             Send <ImageButton> | Visible=true | Size=UDim2.new(0.275359,0,0.579344,0) Pos=UDim2.new(0.828984,0,0.498148,0) Anchor=0.5, 0.5 | AbsPos=1102.7196, 522.983887 AbsSize=205.427383, 52.4244423 | BG=0.317647, 0.619608, 0.337255 BGT=0 Z=1 | Image= ImgTrans=0
+00:38:48 -- [DumperTres]               Txt <TextLabel> | Visible=true | Size=UDim2.new(0.9,0,0.6,0) Pos=UDim2.new(0.5,0,0.5,0) Anchor=0.5, 0.5 | AbsPos=1112.99097, 533.46875 AbsSize=184.884644, 31.4546661 | BG=1, 1, 1 BGT=1 Z=3 | Text="SEND" TextSize=14 Font=Enum.Font.Unknown TextColor=1, 1, 1
+00:38:48 -- [DumperTres]                 UIStroke <UIStroke> Color=0, 0, 0 Thickness=2.5 Transparency=0
+00:38:48 -- [DumperTres]               UIStroke <UIStroke> Color=0, 0, 0 Thickness=1 Transparency=0
+00:38:48 -- [DumperTres]         Frame <Frame> | Visible=true | Size=UDim2.new(1,0,0.186126,0) Pos=UDim2.new(0,0,0.558377,0) Anchor=0, 0 | AbsPos=585.483032, 594.608337 AbsSize=749.034119, 95.8863983 | BG=0, 0, 0 BGT=1 Z=1
+00:38:48 -- [DumperTres]           Fill <Frame> | Visible=true | Size=UDim2.new(1,-3,0.975,-3) Pos=UDim2.new(0.5,0,1,0) Anchor=0.5, 1 | AbsPos=586.983032, 600.005493 AbsSize=746.034119, 90.4892426 | BG=0.137255, 0.176471, 0.196078 BGT=0 Z=1
+00:38:48 -- [DumperTres]             PlayerImage <ImageLabel> | Visible=true | Size=UDim2.new(0.131197,0,0.818178,0) Pos=UDim2.new(0.0140625,0,0.5,0) Anchor=0, 0.5 | AbsPos=597.474182, 608.231934 AbsSize=97.8776855, 74.0363541 | BG=0, 0, 0 BGT=0.5 Z=2 | Image= ImgTrans=0
+00:38:48 -- [DumperTres]               Headshot <ImageLabel> | Visible=true | Size=UDim2.new(1,0,1,0) Pos=UDim2.new(0.5,0,0.5,0) Anchor=0.5, 0.5 | AbsPos=597.474182, 608.231934 AbsSize=97.8776855, 74.0363541 | BG=1, 1, 1 BGT=1 Z=0 | Image=rbxthumb://type=AvatarHeadShot&id=47528603&w=100&h=100 ImgTrans=0
+00:38:48 -- [DumperTres]               UIStroke <UIStroke> Color=0, 0, 0 Thickness=1 Transparency=0
+00:38:48 -- [DumperTres]               Status <Frame> | Visible=true | Size=UDim2.new(0.25,0,0.25,0) Pos=UDim2.new(0.902,0,0.9,0) Anchor=0.5, 0.5 | AbsPos=676.505371, 665.610107 AbsSize=18.5090885, 18.5090885 | BG=0.337255, 0.827451, 0.290196 BGT=0 Z=1
+00:38:48 -- [DumperTres]                 UICorner <UICorner> CornerRadius=1, 0
+00:38:48 -- [DumperTres]                 UIStroke <UIStroke> Color=0, 0, 0 Thickness=1 Transparency=0
+00:38:48 -- [DumperTres]             Status2 <TextLabel> | Visible=true | Size=UDim2.new(0.442671,0,0.25866,0) Pos=UDim2.new(0.388305,0,0.79608,0) Anchor=0.5, 0.5 | AbsPos=711.547668, 660.339111 AbsSize=330.247681, 23.4059868 | BG=1, 1, 1 BGT=1 Z=1 | Text="Online" TextSize=14 Font=Enum.Font.GothamBold TextColor=0.337255, 0.827451, 0.290196
+00:38:48 -- [DumperTres]               UIStroke <UIStroke> Color=0, 0, 0 Thickness=2 Transparency=0
+00:38:48 -- [DumperTres]             Username <TextLabel> | Visible=true | Size=UDim2.new(0.510417,0,0.45,0) Pos=UDim2.new(0.422178,0,0.398178,0) Anchor=0.5, 0.5 | AbsPos=711.547729, 615.67627 AbsSize=380.788269, 40.7201576 | BG=1, 1, 1 BGT=1 Z=1 | Text="SpyderSammy" TextSize=14 Font=Enum.Font.Unknown TextColor=1, 1, 1
+00:38:48 -- [DumperTres]               UIStroke <UIStroke> Color=0, 0, 0 Thickness=2 Transparency=0
+00:38:48 -- [DumperTres]             UIStroke <UIStroke> Color=0, 0, 0 Thickness=1 Transparency=0
+00:38:48 -- [DumperTres]             Send <ImageButton> | Visible=true | Size=UDim2.new(0.275359,0,0.579344,0) Pos=UDim2.new(0.828984,0,0.498148,0) Anchor=0.5, 0.5 | AbsPos=1102.7196, 618.8703 AbsSize=205.427383, 52.4244423 | BG=0.317647, 0.619608, 0.337255 BGT=0 Z=1 | Image= ImgTrans=0
+00:38:48 -- [DumperTres]               Txt <TextLabel> | Visible=true | Size=UDim2.new(0.9,0,0.6,0) Pos=UDim2.new(0.5,0,0.5,0) Anchor=0.5, 0.5 | AbsPos=1112.99097, 629.355164 AbsSize=184.884644, 31.4546661 | BG=1, 1, 1 BGT=1 Z=3 | Text="SEND" TextSize=14 Font=Enum.Font.Unknown TextColor=1, 1, 1
+00:38:48 -- [DumperTres]                 UIStroke <UIStroke> Color=0, 0, 0 Thickness=2.5 Transparency=0
+00:38:48 -- [DumperTres]               UIStroke <UIStroke> Color=0, 0, 0 Thickness=1 Transparency=0
+00:38:48 -- [DumperTres]         Frame <Frame> | Visible=true | Size=UDim2.new(1,0,0.186126,0) Pos=UDim2.new(0,0,0.744503,0) Anchor=0, 0 | AbsPos=585.483032, 690.494751 AbsSize=749.034119, 95.8863983 | BG=0, 0, 0 BGT=1 Z=1
+00:38:48 -- [DumperTres]           Fill <Frame> | Visible=true | Size=UDim2.new(1,-3,0.975,-3) Pos=UDim2.new(0.5,0,1,0) Anchor=0.5, 1 | AbsPos=586.983032, 695.891907 AbsSize=746.034119, 90.4892426 | BG=0.137255, 0.176471, 0.196078 BGT=0 Z=1
+00:38:48 -- [DumperTres]             PlayerImage <ImageLabel> | Visible=true | Size=UDim2.new(0.131197,0,0.818178,0) Pos=UDim2.new(0.0140625,0,0.5,0) Anchor=0, 0.5 | AbsPos=597.474182, 704.118347 AbsSize=97.8776855, 74.0363541 | BG=0, 0, 0 BGT=0.5 Z=2 | Image= ImgTrans=0
+00:38:48 -- [DumperTres]               Headshot <ImageLabel> | Visible=true | Size=UDim2.new(1,0,1,0) Pos=UDim2.new(0.5,0,0.5,0) Anchor=0.5, 0.5 | AbsPos=597.474182, 704.118347 AbsSize=97.8776855, 74.0363541 | BG=1, 1, 1 BGT=1 Z=0 | Image=rbxthumb://type=AvatarHeadShot&id=47528603&w=100&h=100 ImgTrans=0
+00:38:48 -- [DumperTres]               UIStroke <UIStroke> Color=0, 0, 0 Thickness=1 Transparency=0
+00:38:48 -- [DumperTres]               Status <Frame> | Visible=true | Size=UDim2.new(0.25,0,0.25,0) Pos=UDim2.new(0.902,0,0.9,0) Anchor=0.5, 0.5 | AbsPos=676.505371, 761.496521 AbsSize=18.5090885, 18.5090885 | BG=0.827451, 0.14902, 0.14902 BGT=0 Z=1
+00:38:48 -- [DumperTres]                 UICorner <UICorner> CornerRadius=1, 0
+00:38:48 -- [DumperTres]                 UIStroke <UIStroke> Color=0, 0, 0 Thickness=1 Transparency=0
+00:38:48 -- [DumperTres]             Status2 <TextLabel> | Visible=true | Size=UDim2.new(0.442671,0,0.25866,0) Pos=UDim2.new(0.388305,0,0.79608,0) Anchor=0.5, 0.5 | AbsPos=711.547668, 756.225525 AbsSize=330.247681, 23.4059868 | BG=1, 1, 1 BGT=1 Z=1 | Text="Offline" TextSize=14 Font=Enum.Font.GothamBold TextColor=0.827451, 0.14902, 0.14902
+00:38:48 -- [DumperTres]               UIStroke <UIStroke> Color=0, 0, 0 Thickness=2 Transparency=0
+00:38:48 -- [DumperTres]             Username <TextLabel> | Visible=true | Size=UDim2.new(0.510417,0,0.45,0) Pos=UDim2.new(0.422178,0,0.398178,0) Anchor=0.5, 0.5 | AbsPos=711.547729, 711.562683 AbsSize=380.788269, 40.7201576 | BG=1, 1, 1 BGT=1 Z=1 | Text="Crackop" TextSize=14 Font=Enum.Font.Unknown TextColor=1, 1, 1
+00:38:48 -- [DumperTres]               UIStroke <UIStroke> Color=0, 0, 0 Thickness=2 Transparency=0
+00:38:48 -- [DumperTres]             UIStroke <UIStroke> Color=0, 0, 0 Thickness=1 Transparency=0
+00:38:48 -- [DumperTres]             Send <ImageButton> | Visible=true | Size=UDim2.new(0.275359,0,0.579344,0) Pos=UDim2.new(0.828984,0,0.498148,0) Anchor=0.5, 0.5 | AbsPos=1102.7196, 714.756714 AbsSize=205.427383, 52.4244423 | BG=0.439216, 0.439216, 0.439216 BGT=0 Z=1 | Image= ImgTrans=0
+00:38:48 -- [DumperTres]               Txt <TextLabel> | Visible=true | Size=UDim2.new(0.9,0,0.6,0) Pos=UDim2.new(0.5,0,0.5,0) Anchor=0.5, 0.5 | AbsPos=1112.99097, 725.241577 AbsSize=184.884644, 31.4546661 | BG=1, 1, 1 BGT=1 Z=3 | Text="SEND" TextSize=14 Font=Enum.Font.Unknown TextColor=1, 1, 1
+00:38:48 -- [DumperTres]                 UIStroke <UIStroke> Color=0, 0, 0 Thickness=2.5 Transparency=0
+00:38:48 -- [DumperTres]               UIStroke <UIStroke> Color=0, 0, 0 Thickness=1 Transparency=0
+00:38:48 -- [DumperTres]         Frame <Frame> | Visible=true | Size=UDim2.new(1,0,0.186126,0) Pos=UDim2.new(0,0,0,0) Anchor=0, 0 | AbsPos=585.483032, 786.381165 AbsSize=749.034119, 95.8864212 | BG=0, 0, 0 BGT=1 Z=1
+00:38:48 -- [DumperTres]           Fill <Frame> | Visible=true | Size=UDim2.new(1,-3,0.975,-3) Pos=UDim2.new(0.5,0,1,0) Anchor=0.5, 1 | AbsPos=586.983032, 791.77832 AbsSize=746.034119, 90.4892654 | BG=0.137255, 0.176471, 0.196078 BGT=0 Z=1
+00:38:48 -- [DumperTres]             PlayerImage <ImageLabel> | Visible=true | Size=UDim2.new(0.131197,0,0.818178,0) Pos=UDim2.new(0.0140625,0,0.5,0) Anchor=0, 0.5 | AbsPos=597.474182, 800.004761 AbsSize=97.8776855, 74.0363464 | BG=0, 0, 0 BGT=0.5 Z=2 | Image= ImgTrans=0
+00:38:48 -- [DumperTres]               Headshot <ImageLabel> | Visible=true | Size=UDim2.new(1,0,1,0) Pos=UDim2.new(0.5,0,0.5,0) Anchor=0.5, 0.5 | AbsPos=597.474182, 800.004761 AbsSize=97.8776855, 74.0363464 | BG=1, 1, 1 BGT=1 Z=0 | Image=rbxthumb://type=AvatarHeadShot&id=47528603&w=100&h=100 ImgTrans=0
+00:38:48 -- [DumperTres]               UIStroke <UIStroke> Color=0, 0, 0 Thickness=1 Transparency=0
+00:38:48 -- [DumperTres]               Status <Frame> | Visible=true | Size=UDim2.new(0.25,0,0.25,0) Pos=UDim2.new(0.902,0,0.9,0) Anchor=0.5, 0.5 | AbsPos=676.505371, 857.382935 AbsSize=18.5090866, 18.5090866 | BG=0.337255, 0.827451, 0.290196 BGT=0 Z=1
+00:38:48 -- [DumperTres]                 UICorner <UICorner> CornerRadius=1, 0
+00:38:48 -- [DumperTres]                 UIStroke <UIStroke> Color=0, 0, 0 Thickness=1 Transparency=0
+00:38:48 -- [DumperTres]             Status2 <TextLabel> | Visible=true | Size=UDim2.new(0.442671,0,0.25866,0) Pos=UDim2.new(0.388305,0,0.79608,0) Anchor=0.5, 0.5 | AbsPos=711.547668, 852.112 AbsSize=330.247681, 23.4059982 | BG=1, 1, 1 BGT=1 Z=1 | Text="Online" TextSize=14 Font=Enum.Font.GothamBold TextColor=0.337255, 0.827451, 0.290196
+00:38:48 -- [DumperTres]               UIStroke <UIStroke> Color=0, 0, 0 Thickness=2 Transparency=0
+00:38:48 -- [DumperTres]             Username <TextLabel> | Visible=true | Size=UDim2.new(0.510417,0,0.45,0) Pos=UDim2.new(0.422178,0,0.398179,0) Anchor=0.5, 0.5 | AbsPos=711.547729, 807.449097 AbsSize=380.788269, 40.7201691 | BG=1, 1, 1 BGT=1 Z=1 | Text="Crackop" TextSize=14 Font=Enum.Font.Unknown TextColor=1, 1, 1
+00:38:48 -- [DumperTres]               UIStroke <UIStroke> Color=0, 0, 0 Thickness=2 Transparency=0
+00:38:48 -- [DumperTres]             UIStroke <UIStroke> Color=0, 0, 0 Thickness=1 Transparency=0
+00:38:48 -- [DumperTres]             Send <ImageButton> | Visible=true | Size=UDim2.new(0.275359,0,0.579344,0) Pos=UDim2.new(0.828984,0,0.498148,0) Anchor=0.5, 0.5 | AbsPos=1102.7196, 810.643188 AbsSize=205.427383, 52.4244537 | BG=0.317647, 0.619608, 0.337255 BGT=0 Z=1 | Image= ImgTrans=0
+00:38:48 -- [DumperTres]               Txt <TextLabel> | Visible=true | Size=UDim2.new(0.9,0,0.6,0) Pos=UDim2.new(0.5,0,0.5,0) Anchor=0.5, 0.5 | AbsPos=1112.99097, 821.128052 AbsSize=184.884644, 31.4546738 | BG=1, 1, 1 BGT=1 Z=3 | Text="SEND" TextSize=14 Font=Enum.Font.Unknown TextColor=1, 1, 1
+00:38:48 -- [DumperTres]                 UIStroke <UIStroke> Color=0, 0, 0 Thickness=2.5 Transparency=0
+00:38:48 -- [DumperTres]               UIStroke <UIStroke> Color=0, 0, 0 Thickness=1 Transparency=0
+00:38:48 -- [DumperTres]     UIAspectRatioConstraint <UIAspectRatioConstraint>
+00:38:48 -- [DumperTres]     Header <Frame> | Visible=true | Size=UDim2.new(1,0,0.118,0) Pos=UDim2.new(0.5,0,0,0) Anchor=0.5, 0 | AbsPos=573.899963, 131 AbsSize=772.200073, 82.8359985 | BG=0.333333, 0.439216, 0.498039 BGT=0 Z=1
+00:38:48 -- [DumperTres]       Close <ImageButton> | Visible=true | Size=UDim2.new(0.104639,0,0.77703,0) Pos=UDim2.new(0.935,0,0.5,0) Anchor=0.5, 0.5 | AbsPos=1255.50598, 140.234955 AbsSize=80.8019104, 64.3660965 | BG=1, 1, 1 BGT=1 Z=1 | Image=rbxassetid://105016554772347 ImgTrans=0
+00:38:48 -- [DumperTres]         Txt <TextLabel> | Visible=true | Size=UDim2.new(1,0,0.56,0) Pos=UDim2.new(0.5,0,0.5,0) Anchor=0.5, 0.5 | AbsPos=1255.50598, 154.395493 AbsSize=80.8019104, 36.0450134 | BG=1, 1, 1 BGT=1 Z=1 | Text="X" TextSize=14 Font=Enum.Font.Unknown TextColor=1, 1, 1
+00:38:48 -- [DumperTres]           UIStroke <UIStroke> Color=0, 0, 0 Thickness=3 Transparency=0
+00:38:48 -- [DumperTres]           UIPadding <UIPadding>
+00:38:48 -- [DumperTres]       Txts <Frame> | Visible=true | Size=UDim2.new(0.5,0,1,0) Pos=UDim2.new(0.0218341,0,0.5,0) Anchor=0, 0.5 | AbsPos=590.760254, 131 AbsSize=386.100037, 82.8359985 | BG=1, 1, 1 BGT=1 Z=1
+00:38:48 -- [DumperTres]         UIListLayout <UIListLayout> FillDirection=Enum.FillDirection.Vertical Padding=0.0350877196, 0 SortOrder=Enum.SortOrder.LayoutOrder
+00:38:48 -- [DumperTres]         Txt1 <TextLabel> | Visible=true | Size=UDim2.new(1.17736,0,0.49573,0) Pos=UDim2.new(0.58868,0,0.333334,0) Anchor=0.5, 0.5 | AbsPos=590.760254, 138.079849 AbsSize=454.578522, 41.0643044 | BG=1, 1, 1 BGT=1 Z=1 | Text="TRADE" TextSize=14 Font=Enum.Font.Unknown TextColor=1, 1, 1
+00:38:48 -- [DumperTres]           UIStroke <UIStroke> Color=0, 0, 0 Thickness=2 Transparency=0
+00:38:48 -- [DumperTres]         Txt2 <TextLabel> | Visible=true | Size=UDim2.new(1.72169,0,0.298246,0) Pos=UDim2.new(0.860846,0,0.765409,0) Anchor=0.5, 0.5 | AbsPos=590.760254, 182.050674 AbsSize=664.745728, 24.7054749 | BG=1, 1, 1 BGT=1 Z=1 | Text="Select a player to send a trade offer to" TextSize=14 Font=Enum.Font.Unknown TextColor=0.788235, 0.788235, 0.788235
+00:38:48 -- [DumperTres]           UIStroke <UIStroke> Color=0, 0, 0 Thickness=2 Transparency=0
+00:38:48 -- [DumperTres]     Btns <ImageLabel> | Visible=true | Size=UDim2.new(0.961216,0,0.102296,0) Pos=UDim2.new(0.5,0,0.1875,0) Anchor=0.5, 0.5 | AbsPos=588.874451, 226.719116 AbsSize=742.251099, 71.8117523 | BG=1, 1, 1 BGT=1 Z=0 | Image= ImgTrans=0
+00:38:48 -- [DumperTres]       All <ImageButton> | Visible=true | Size=UDim2.new(0.325,0,1,0) Pos=UDim2.new(0.762465,0,0.498148,0) Anchor=0.5, 0.5 | AbsPos=587.01886, 226.719116 AbsSize=241.231598, 71.8117523 | BG=0.45098, 0.596078, 0.67451 BGT=0 Z=1 | Image= ImgTrans=0
+00:38:48 -- [DumperTres]         Txt <TextLabel> | Visible=true | Size=UDim2.new(0.9,0,0.6,0) Pos=UDim2.new(0.5,0,0.5,0) Anchor=0.5, 0.5 | AbsPos=599.080444, 241.081482 AbsSize=217.108429, 43.0870514 | BG=1, 1, 1 BGT=1 Z=3 | Text="Players" TextSize=14 Font=Enum.Font.Unknown TextColor=1, 1, 1
+00:38:48 -- [DumperTres]           UIStroke <UIStroke> Color=0, 0, 0 Thickness=2.5 Transparency=0
+00:38:48 -- [DumperTres]         UIStroke <UIStroke> Color=0, 0, 0 Thickness=1 Transparency=0
+00:38:48 -- [DumperTres]       Friends <ImageButton> | Visible=true | Size=UDim2.new(0.325,0,1,0) Pos=UDim2.new(0.549252,0,0.498148,0) Anchor=0.5, 0.5 | AbsPos=839.384216, 226.719116 AbsSize=241.231598, 71.8117523 | BG=0.317647, 0.619608, 0.337255 BGT=0 Z=1 | Image= ImgTrans=0
+00:38:48 -- [DumperTres]         Txt <TextLabel> | Visible=true | Size=UDim2.new(0.9,0,0.6,0) Pos=UDim2.new(0.5,0,0.5,0) Anchor=0.5, 0.5 | AbsPos=851.445801, 241.081482 AbsSize=217.108429, 43.0870514 | BG=1, 1, 1 BGT=1 Z=3 | Text="History" TextSize=14 Font=Enum.Font.Unknown TextColor=1, 1, 1
+00:38:48 -- [DumperTres]           UIStroke <UIStroke> Color=0, 0, 0 Thickness=2.5 Transparency=0
+00:38:48 -- [DumperTres]         UIStroke <UIStroke> Color=0, 0, 0 Thickness=1 Transparency=0
+00:38:48 -- [DumperTres]       Global <ImageButton> | Visible=true | Size=UDim2.new(0.325,0,1,0) Pos=UDim2.new(0.336039,0,0.498148,0) Anchor=0.5, 0.5 | AbsPos=1091.74951, 226.719116 AbsSize=241.231598, 71.8117523 | BG=0.45098, 0.596078, 0.67451 BGT=0 Z=1 | Image= ImgTrans=0
+00:38:48 -- [DumperTres]         Txt <TextLabel> | Visible=true | Size=UDim2.new(0.9,0,0.6,0) Pos=UDim2.new(0.5,0,0.5,0) Anchor=0.5, 0.5 | AbsPos=1103.81116, 241.081482 AbsSize=217.108429, 43.0870514 | BG=1, 1, 1 BGT=1 Z=3 | Text="Settings" TextSize=14 Font=Enum.Font.Unknown TextColor=1, 1, 1
+00:38:48 -- [DumperTres]           UIStroke <UIStroke> Color=0, 0, 0 Thickness=2.5 Transparency=0
+00:38:48 -- [DumperTres]         UIStroke <UIStroke> Color=0, 0, 0 Thickness=1 Transparency=0
+00:38:48 -- [DumperTres]       UIListLayout <UIListLayout> FillDirection=Enum.FillDirection.Horizontal Padding=0.0149999997, 0 SortOrder=Enum.SortOrder.LayoutOrder
+00:38:48 -- [DumperTres]     SideBtns <ImageLabel> | Visible=false | Size=UDim2.new(0.3,0,0.101648,0) Pos=UDim2.new(-0.02,0,0.187824,0) Anchor=1, 0.5 | AbsPos=326.795959, 227.173981 AbsSize=231.660034, 71.3568649 | BG=1, 1, 1 BGT=1 Z=0 | Image= ImgTrans=0
+00:38:48 -- [DumperTres]       All <ImageButton> | Visible=true | Size=UDim2.new(1,0,1,0) Pos=UDim2.new(0.762465,0,0.498148,0) Anchor=0.5, 0.5 | AbsPos=326.795959, 227.173981 AbsSize=231.660034, 71.3568649 | BG=0.317647, 0.619608, 0.337255 BGT=0 Z=1 | Image= ImgTrans=0
+00:38:48 -- [DumperTres]         Txt <TextLabel> | Visible=true | Size=UDim2.new(0.9,0,0.6,0) Pos=UDim2.new(0.5,0,0.5,0) Anchor=0.5, 0.5 | AbsPos=338.378967, 241.445343 AbsSize=208.494019, 42.8141212 | BG=1, 1, 1 BGT=1 Z=3 | Text="All" TextSize=14 Font=Enum.Font.Unknown TextColor=1, 1, 1
+00:38:48 -- [DumperTres]           UIStroke <UIStroke> Color=0, 0, 0 Thickness=2.5 Transparency=0
+00:38:48 -- [DumperTres]         UIStroke <UIStroke> Color=0, 0, 0 Thickness=1 Transparency=0
+00:38:48 -- [DumperTres]       Friends <ImageButton> | Visible=true | Size=UDim2.new(1,0,1,0) Pos=UDim2.new(0.549252,0,0.498148,0) Anchor=0.5, 0.5 | AbsPos=326.795959, 309.234375 AbsSize=231.660034, 71.3568649 | BG=0.45098, 0.596078, 0.67451 BGT=0 Z=1 | Image= ImgTrans=0
+00:38:48 -- [DumperTres]         Txt <TextLabel> | Visible=true | Size=UDim2.new(0.9,0,0.6,0) Pos=UDim2.new(0.5,0,0.5,0) Anchor=0.5, 0.5 | AbsPos=338.378967, 323.505737 AbsSize=208.494019, 42.8141212 | BG=1, 1, 1 BGT=1 Z=3 | Text="Friends" TextSize=14 Font=Enum.Font.Unknown TextColor=1, 1, 1
+00:38:48 -- [DumperTres]           UIStroke <UIStroke> Color=0, 0, 0 Thickness=2.5 Transparency=0
+00:38:48 -- [DumperTres]         UIStroke <UIStroke> Color=0, 0, 0 Thickness=1 Transparency=0
+00:38:48 -- [DumperTres]       UIListLayout <UIListLayout> FillDirection=Enum.FillDirection.Vertical Padding=0.150000006, 0 SortOrder=Enum.SortOrder.LayoutOrder
+00:38:48 -- [DumperTres] ===== FIM ARVORE ENXUTA =====
+00:38:48 -- [DumperTres] PRONTO (DumperTres). Copie o log todo e salve no repo como: dumper tres.txt
